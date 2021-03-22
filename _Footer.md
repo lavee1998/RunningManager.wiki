@@ -1,7 +1,7 @@
 Horváth Milán (B1V655)
 - ActionScreen fejlesztése (koordinációk nyomankövetése)
 - ListScreen elkészítése
-- DetailScreen elkészítése
+- DetailsScreen elkészítése
 
 Kovács Levente (BK29F1)
 - Az alkalmazás struktúrájának felépítése
