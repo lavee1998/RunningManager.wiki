@@ -13,6 +13,6 @@ Kovács Levente (BK29F1)
 
 Jónás Eszter Laura (ML9MF9)
 - MapComponent elkészítése
-- Redux implementálása
-- Async Storage implementálása
+- Redux integrálása
+- Async Storage integrálása
 - Esetleges hibajavítások
