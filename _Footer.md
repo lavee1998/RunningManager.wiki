@@ -14,5 +14,5 @@ Kovács Levente (BK29F1)
 Jónás Eszter Laura (ML9MF9)
 - MapComponent elkészítése
 - Redux integrálása (perzisztencia)
-- Async Storage integrálása (perzisztencia)
+- Async Storage integrálása (állandó perzisztencia)
 - Esetleges hibajavítások
