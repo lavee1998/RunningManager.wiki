@@ -2,14 +2,17 @@ Horváth Milán (B1V655)
 - ActionScreen fejlesztése (koordinációk nyomankövetése)
 - ListScreen elkészítése
 - DetailsScreen elkészítése
+- Esetleges hibajavítások
 
 Kovács Levente (BK29F1)
-- Az alkalmazás struktúrájának felépítése
+- Az alkalmazás struktúrájának felépítése (routing megvalósítása)
 - ActionScreen fejlesztése
 - HomeScreen elkészítése
 - Navigációtab elkészítése
+- Esetleges hibajavítások
 
 Jónás Eszter Laura (ML9MF9)
 - MapComponent elkészítése
 - Redux implementálása
 - Async Storage implementálása
+- Esetleges hibajavítások
